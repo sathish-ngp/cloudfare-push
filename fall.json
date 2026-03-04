@@ -1,0 +1,200 @@
+[
+	{
+		"Name": "Joseph",
+		"firstname": "Joseph",
+		"email": "joe.hill55@hotmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "T7S 1N7",
+		"lastname": "Hill",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Callista",
+		"firstname": "Callista",
+		"email": "Callistahill1@gmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "T7S 1H2",
+		"lastname": "Hill",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Jay",
+		"firstname": "Jay",
+		"email": "mcarthur_jay@live.ca",
+		"companyname": "Contract",
+		"is_contractor": 1,
+		"postalcode": "K0K 1H0",
+		"lastname": "McArthur",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Bruce",
+		"firstname": "Bruce",
+		"email": "soopasunshine@hotmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "V0E 1M0",
+		"lastname": "Wheatley",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Jacob",
+		"firstname": "Jacob",
+		"email": "Jake1980123@hotmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "V0E 2W1",
+		"lastname": "Lysons",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Heather",
+		"firstname": "Heather",
+		"email": "soopasunshine@gmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "V0E 2W1",
+		"lastname": "Wheatley",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Liam",
+		"firstname": "Liam",
+		"email": "liammcnamee4@gmail.com",
+		"companyname": "Mcnamee",
+		"is_contractor": 1,
+		"postalcode": "M1S 1M3",
+		"lastname": "Mcnamee",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Stacey",
+		"firstname": "Stacey",
+		"email": "staceychislett@hotmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "A0B 3L0",
+		"lastname": "Mahoney",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Ken",
+		"firstname": "Ken",
+		"email": "mav.is.erick@gmail.com",
+		"companyname": "KNR Lock",
+		"is_contractor": 1,
+		"postalcode": "S7L 7K1",
+		"lastname": "Hanson",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Jacob",
+		"firstname": "Jacob",
+		"email": "jakemoses22@gmail.com",
+		"companyname": "Deseret home improvements ltd.",
+		"is_contractor": 1,
+		"postalcode": "B2V 1M7",
+		"lastname": "Moses",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Linda",
+		"firstname": "Linda",
+		"email": "linda.carter70@hotmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "P0J 1C0",
+		"lastname": "Carter",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Jamie",
+		"firstname": "Jamie",
+		"email": "jamiegcarter@hotmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "P0J 1C0",
+		"lastname": "Carter",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Dave",
+		"firstname": "Dave",
+		"email": "rankin@nbnet.nb.ca",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "E3B 8J3",
+		"lastname": "Rankin",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Rick",
+		"firstname": "Rick",
+		"email": "rickandsusan1@gmail.com",
+		"companyname": "",
+		"is_contractor": 0,
+		"postalcode": "N0G 2K0",
+		"lastname": "Smith",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Kalan",
+		"firstname": "Kalan",
+		"email": "K-MAINE@HOTMAIL.COM",
+		"companyname": "Chesterstone investments",
+		"is_contractor": 1,
+		"postalcode": "NOB 1T0",
+		"lastname": "Maine",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Patrick",
+		"firstname": "Patrick",
+		"email": "patrickjdobbin@gmail.com",
+		"companyname": "North Shore Handyman Ltd",
+		"is_contractor": 1,
+		"postalcode": "B0K 1V0",
+		"lastname": "Dobbin",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Wendell",
+		"firstname": "Wendell",
+		"email": "wendellgillert@hotmail.com",
+		"companyname": "Snillgillville",
+		"is_contractor": 1,
+		"postalcode": "S6H 3H4",
+		"lastname": "",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	},
+	{
+		"Name": "Conrad",
+		"firstname": "Conrad",
+		"email": "consinke@gmail.com",
+		"companyname": "1712766 AB",
+		"is_contractor": 1,
+		"postalcode": "T0K 1V0",
+		"lastname": "",
+		"preferred_language": "en",
+		"consenttype": "explicit"
+	}
+]

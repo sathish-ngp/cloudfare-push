@@ -1,0 +1,29 @@
+<form
+	action="https://mailbox.gamiflow.com/api/public/contacts/cl_693813994c61a336617ee913_miyjqytt"
+	method="POST"
+>
+	<input type="email" name="email" placeholder="Email" required />
+	<input type="text" name="firstName" placeholder="First Name" />
+	<input type="text" name="lastName" placeholder="Last Name" />
+	<input type="tel" name="phone" placeholder="Phone" />
+	<button type="submit">Subscribe</button>
+</form>
+
+<!-- JavaScript Fetch Example -->
+<script>
+	fetch(
+		'https://mailbox.gamiflow.com/api/public/contacts/cl_693813994c61a336617ee913_miyjqytt',
+		{
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({
+				email: 'sathish@gmail.com',
+				firstName: 'Sathish',
+				lastName: 'Kumar',
+				phone: '8870425357',
+			}),
+		}
+	)
+		.then(res => res.json())
+		.then(data => console.log(data));
+</script>

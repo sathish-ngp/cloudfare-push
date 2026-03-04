@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>API Call on Button Click</title>
+	</head>
+	<body>
+		<button id="callApiBtn">Call API for JSON Items</button>
+
+		<script>
+			// const proxyUrl = 'https://cors-anywhere.herokuapp.com/';
+			// const targetUrl =
+			// 	'https://t29585.homehardware.ca/_api/en/emailmarketing/newCustomer';
+			const testTargetUrl = 'https://csv-dump.devshothive.workers.dev';
+			const jsonArray = [
+				{
+					ID: 6269218078,
+					name: 'Theo McVeigh',
+					first_name: 'Theo',
+					last_name: 'McVeigh',
+					email: 'theodore@cmcveigh.com',
+					Status: 'Valid',
+					Action: 'Enter Contact Information',
+					Entries: 1,
+					Details: '',
+					city: 'Morin-Heights',
+					region: 'QC',
+					country: 'Canada',
+					When: '2026-01-23 06:37:00 -0800',
+					'IP Number': 10,
+					'Landing Page URL':
+						'http://hhcontest.ca/WinterPROAppreciationEventFR/',
+					'Referring URL': '',
+					Integration: 'Existing',
+					tradetype:
+						'General contractor for remodeling, additions, and repairs',
+					businessname: 'Construction McVeigh',
+					preferred_language: 'fr',
+					storeLocation: 'Riopel Centre De Renovation, Sainte-Adele, Quebec',
+					postcode: 'J0R 1H0',
+					contractor: 'Y',
+					FIELD24: '',
+					FIELD25: '',
+					FIELD26: '',
+				},
+				{
+					ID: 6269205524,
+					name: 'Patrick Forget',
+					first_name: 'Patrick',
+					last_name: 'Forget',
+					email: 'paforget14@gmail.com',
+					Status: 'Valid',
+					Action: 'Enter Contact Information',
+					Entries: 1,
+					Details: '',
+					city: 'St-Hippolyte',
+					region: 'QC',
+					country: 'Canada',
+					When: '2026-01-23 06:02:42 -0800',
+					'IP Number': 11,
+					'Landing Page URL':
+						'https://hhcontest.ca/WinterPROAppreciationEventFR/',
+					'Referring URL': '',
+					Integration: 'Existing',
+					tradetype:
+						'General contractor for remodeling, additions, and repairs',
+					businessname: 'Passion Habitation 2021',
+					preferred_language: 'fr',
+					storeLocation: 'Riopel Centre De Renovation, Sainte-Adele, Quebec',
+					postcode: 'J8A 3E8',
+					contractor: 'Y',
+					FIELD24: '',
+					FIELD25: '',
+					FIELD26: '',
+				},
+				{
+					ID: 6269196241,
+					name: 'Mario Junoir Robert',
+					first_name: 'Mario',
+					last_name: 'Junoir Robert',
+					email: 'constructionmk2@gmail.com',
+					Status: 'Valid',
+					Action: 'Enter Contact Information',
+					Entries: 1,
+					Details: '',
+					city: '',
+					region: 'QC',
+					country: 'Canada',
+					When: '2026-01-23 05:34:47 -0800',
+					'IP Number': 13,
+					'Landing Page URL':
+						'https://hhcontest.ca/WinterPROAppreciationEventFR/',
+					'Referring URL': '',
+					Integration: 'Existing',
+					tradetype:
+						'General contractor for remodeling, additions, and repairs',
+					businessname: 'Construction mk2 inc',
+					preferred_language: 'fr',
+					storeLocation: 'Riopel Centre De Renovation, Sainte-Adele, Quebec',
+					postcode: 'J8B 1E1',
+					contractor: 'Y',
+					FIELD24: '',
+					FIELD25: '',
+					FIELD26: '',
+				},
+				{
+					ID: 6264243946,
+					name: 'Sylvain Chouinard',
+					first_name: 'Sylvain',
+					last_name: 'Chouinard',
+					email: 'sunfire99_27@hotmail.com',
+					Status: 'Valid',
+					Action: 'Enter Contact Information',
+					Entries: 1,
+					Details: '',
+					city: 'Chandler',
+					region: 'QC',
+					country: 'Canada',
+					When: '2026-01-09 12:49:27 -0800',
+					'IP Number': 76,
+					'Landing Page URL':
+						'https://hhcontest.ca/winterproappreciationeventfr/',
+					'Referring URL': 'https://hhcontest.ca/WinterPROAppreciationEventFR/',
+					Integration: 'Existing',
+					tradetype: '',
+					businessname: '',
+					preferred_language: 'fr',
+					storeLocation: 'Nadeau Materiaux De Construction In, Newport, Quebec',
+					postcode: 'G0C 1K0',
+					contractor: '',
+					FIELD24: '',
+					FIELD25: '',
+					FIELD26: '',
+				},
+			];
+
+			async function callApiAndStoreData() {
+				const results = [];
+				for (const item of jsonArray) {
+					// const normalizedData = {
+					// 	autoSubscribe: true,
+					// 	email: item?.email,
+					// 	values: {
+					// 		preferred_language: 'en', // 'en' or 'fr'
+					// 		is_contractor: item?.is_contractor?.toLowerCase() ?? '', // the contractor indicator, boolean 1/0
+					// 		loyaltyflag: item?.loyaltyflag ?? '', // the scene+ indicator, boolean 1/0
+					// 		source: 'Bumpgen_Win_Your_Purchase',
+					// 		firstname: item?.firstname ?? '',
+					// 		lastname: item?.lastname ?? '',
+					// 		postalcode: item?.postalcode ?? '',
+					// 		mobilephone: item?.mobilephone ?? '',
+					// 		consenttype: 'explicit',
+					// 		companyname: item?.companyname ?? '', // optional
+					// 		birthdate_day: '', // optional, should be an integer
+					// 		birthdate_month: '', // optional, should be an integer
+					// 		birthdate_year: '', // optional, should be an integer
+					// 	},
+					// };
+					try {
+						const response = await fetch(testTargetUrl, {
+							method: 'POST',
+							headers: {
+								'Content-Type': 'application/json',
+								bhcbypass: '7D37Eafa1537DBaBD5FaFFb955c890EA',
+							},
+							body: JSON.stringify(item),
+						});
+						const data = await response.json();
+						results.push(data);
+					} catch (error) {
+						console.error('Error calling API for item:', item, error);
+					}
+				}
+				console.log('All API data:', results);
+			}
+
+			document.getElementById('callApiBtn').addEventListener('click', () => {
+				callApiAndStoreData();
+			});
+		</script>
+	</body>
+</html>
